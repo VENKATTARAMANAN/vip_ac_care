@@ -1,14 +1,13 @@
-
 :root {
-  --primary: #087EBD;
+  --primary: #087ebd;
   --primary-dark: #075985;
-  --navy: #0F2742;
-  --dark: #1F2937;
-  --gray: #5B6472;
-  --light: #EAF6FC;
+  --navy: #0f2742;
+  --dark: #1f2937;
+  --gray: #5b6472;
+  --light: #eaf6fc;
   --white: #ffffff;
-  --gold: #F59E0B;
-  --gold-light: #FBBF24;
+  --gold: #f59e0b;
+  --gold-light: #fbbf24;
   --shadow: 0 4px 20px rgba(8, 126, 189, 0.12);
 }
 
@@ -30,7 +29,11 @@ body {
 }
 
 body {
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
   color: var(--dark);
   line-height: 1.6;
   background: var(--white);
@@ -46,7 +49,7 @@ body {
 /* TOP BAR               */
 /* ===================== */
 
-.insta-img{
+.insta-img {
   width: 40px;
   height: 40px;
   object-fit: cover;
@@ -198,6 +201,7 @@ body {
   margin: 0 auto;
   overflow: hidden;
   border-radius: 0;
+  padding: 20px 0px;
 }
 
 .slider-track {
@@ -209,7 +213,7 @@ body {
   width: 100%;
   flex-shrink: 0;
   aspect-ratio: 16 / 7;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .slider-arrow {
@@ -261,7 +265,7 @@ body {
 /* ===================== */
 
 .hero {
-  background: linear-gradient(135deg, #EAF6FC 0%, #D6EBF5 50%, #C7E4F2 100%);
+  background: linear-gradient(135deg, #eaf6fc 0%, #d6ebf5 50%, #c7e4f2 100%);
   padding: 60px 60px;
 }
 
@@ -307,7 +311,7 @@ body {
   height: auto;
   display: block;
   margin: 0 auto;
-  filter: drop-shadow(0 10px 30px rgba(8, 126, 189, 0.20));
+  filter: drop-shadow(0 10px 30px rgba(8, 126, 189, 0.2));
 }
 
 /* ===================== */
@@ -407,8 +411,10 @@ body {
   border-radius: 16px;
   padding: 28px 22px;
   text-align: center;
-  transition: transform 0.25s, box-shadow 0.25s;
-  border: 1px solid #D6EBF5;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  border: 1px solid #d6ebf5;
 }
 
 .service-card:hover {
@@ -437,7 +443,7 @@ body {
 /* ===================== */
 
 .process {
-  background: #F4FAFD;
+  background: #f4fafd;
 }
 
 .process-grid {
@@ -627,9 +633,9 @@ body {
 
 .admin-image-row {
   padding: 14px;
-  border: 1px solid #D6EBF5;
+  border: 1px solid #d6ebf5;
   border-radius: 10px;
-  background: #F4FAFD;
+  background: #f4fafd;
 }
 
 .admin-preview {
@@ -665,7 +671,7 @@ body {
 .admin-btn-secondary {
   background: var(--light);
   color: var(--primary-dark);
-  border: 1px solid #C7E4F2;
+  border: 1px solid #c7e4f2;
 }
 
 .admin-btn-danger {
@@ -721,7 +727,7 @@ body {
 }
 
 .final-cta p {
-  margin-bottom: 24px;
+  margin-bottom : 24px;
   opacity: 0.9;
 }
 
@@ -744,8 +750,8 @@ body {
 /* ===================== */
 
 .footer {
-  background: #08243D;
-  color: #B9D8EA;
+  background: #08243d;
+  color: #b9d8ea;
   padding: 50px 0 0;
 }
 
@@ -753,12 +759,12 @@ body {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr;
   gap: 40px;
-  padding-bottom: 40px;
+  padding-bottom : 40px;
 }
 
 .footer-logo {
-  height: 60px;
-  margin-bottom: 10px;
+  height : 60px;
+  margin-bottom : 10px;
   background: white;
   border-radius: 8px;
   padding: 4px;
@@ -772,14 +778,14 @@ body {
 .footer-links h4,
 .footer-contact h4 {
   color: white;
-  margin-bottom: 14px;
+  margin-bottom : 14px;
 }
 
 .footer-links a {
   display: block;
-  color: #B9D8EA;
+  color: #b9d8ea;
   text-decoration: none;
-  margin-bottom: 8px;
+  margin-bottom : 8px;
   transition: color 0.2s;
 }
 
@@ -788,20 +794,20 @@ body {
 }
 
 .footer-contact p {
-  margin-bottom: 8px;
+  margin-bottom : 8px;
 }
 
 .footer-bottom {
-  border-top: 1px solid #244B68;
+  border-top : 1px solid #244b68;
   padding: 20px;
   text-align: center;
   font-size: 0.9rem;
 }
 
 .footer-bottom .disclaimer {
-  margin-top: 6px;
+  margin-top : 6px;
   font-size: 0.8rem;
-  color: #B9D8EA;
+  color: #b9d8ea;
 }
 
 /* ===================== */
@@ -812,15 +818,17 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #B9D8EA;
+  color: #b9d8ea;
   text-decoration: none;
   margin: 10px 0;
   font-weight: 500;
-  transition: color 0.25s ease, transform 0.2s ease;
+  transition:
+    color 0.25s ease,
+    transform 0.2s ease;
 }
 
 .instagram-link:hover {
-  color: #E1306C;
+  color: #e1306c;
   transform: translateY(-1px);
 }
 
@@ -834,8 +842,8 @@ body {
 
 .menu-toggle {
   display: none;
-  width: 44px;
-  height: 44px;
+  width : 44px;
+  height : 44px;
   padding: 9px;
   border: 0;
   border-radius: 8px;
@@ -850,11 +858,13 @@ body {
 
 .menu-toggle span {
   display: block;
-  width: 25px;
-  height: 3px;
+  width : 25px;
+  height : 3px;
   border-radius: 3px;
   background: var(--navy);
-  transition: transform 0.25s ease, opacity 0.2s ease;
+  transition:
+    transform 0.25s ease,
+    opacity 0.2s ease;
 }
 
 .menu-toggle.active span:nth-child(1) {
@@ -903,7 +913,7 @@ body {
 
   .name-logo {
     font-size: 26px;
-    left: 0;
+    left : 0;
   }
 
   .slider {
@@ -911,8 +921,8 @@ body {
   }
 
   .slider-arrow {
-    width: 36px;
-    height: 36px;
+    width : 36px;
+    height : 36px;
     font-size: 1.3rem;
   }
 
@@ -933,7 +943,7 @@ body {
     gap: 6px 10px;
     padding: 7px 12px;
     font-size: 0.76rem;
-    text-align: left;
+    text-align : left;
   }
 
   .top-bar-actions {
@@ -949,27 +959,27 @@ body {
   /* Navbar stays at the top on mobile too */
   .navbar {
     position: sticky;
-    top: 0;
+    top : 0;
   }
 
   .navbar + * {
-    margin-top: 0;
+    margin-top : 0;
   }
 
   .nav-container {
     position: relative;
-    min-height: 68px;
+    min-height : 68px;
     padding: 8px 14px;
     gap: 10px;
   }
 
   .logo-link {
-    height: 48px;
-    min-width: 0;
+    height : 48px;
+    min-width : 0;
   }
 
   .logo-link .logo-img {
-    max-width: 64px;
+    max-width : 64px;
   }
 
   .name-logo {
@@ -1018,7 +1028,7 @@ body {
   }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 780px) {
   .top-bar {
     justify-content: center;
     text-align: center;
@@ -1148,8 +1158,20 @@ body {
   width: 100%;
   overflow: hidden;
   position: relative;
-  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
 }
 
 .brands-track {
@@ -1232,7 +1254,7 @@ body {
   }
 }
 
- /* instagram icon adjustments for mobile view */
+/* instagram icon adjustments for mobile view */
 
 @media (max-width: 768px) {
   .instagram-icon {
